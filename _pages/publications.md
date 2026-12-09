@@ -49,7 +49,9 @@ permalink: /publications/
 
 - <strong>Wang, C.</strong> "[On the Optimality of Random Features under General Conditions: Misspecified Cases and Robust Learning](https://arxiv.org/pdf/2610.18333)". Under review.
 
-- Wang, Y., Chen, Z.<sup>#</sup>, <strong>Wang, C.</strong><sup>$^\star$</sup>, He, X.   "Sparse Multiple Functional Support Vector Machines with Blockwise Randomized Sketching". Under review.
+- Wang, Y., Chen, Z.<sup>#</sup>, <strong>Wang, C.</strong><sup>$^\star$</sup>, He, X. "Sparse Multiple Functional Support Vector Machines with Blockwise Randomized Sketching". Under review.
+
+- <strong>Wang, C.</strong>, Zhou, F., Ying, C. "[Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings](http://arxiv.org/abs/2612.10590)". Under review.
 
 
 
