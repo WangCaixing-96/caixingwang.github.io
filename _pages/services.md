@@ -16,6 +16,7 @@ author_profile: true
 * Econometric Review
 * Journal of Parallel and Distributed Computing (JPDC)
 * Neurocomputing
+* Mathematics
 
 ## Reviewer (Conference)
 
