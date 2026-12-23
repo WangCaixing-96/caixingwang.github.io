@@ -26,9 +26,9 @@ Education
 
 Research Interests
 ======
+* Statistical methods for LLM and foundation models
 * Quantile regression
-* Large-scale data analysis
-* Nonparametric methods: Kernel methods and Deep Neural Network
+* Nonparametric methods: kernel methods and deep Neural Network
 * Statistical learning theory
 * Distributed learning and transfer learning
 
