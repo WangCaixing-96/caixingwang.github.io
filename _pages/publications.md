@@ -45,7 +45,7 @@ permalink: /publications/
 
 - <strong>Wang, C.</strong>, Wang, Y. "[Random Projections for Spectral Algorithms: Optimal Rates in Sobolev Norms](https://arxiv.org/pdf/2610.30948)". Major revision Resubmitted to Artificial Intelligence Journal.
 
-- <strong>Wang, C.</strong>, Ying, C., Feng, X., He, X. "Optimal Calibration and Power Limits for Large Language Model Watermark Detection". Under review.
+- <strong>Wang, C.</strong>, Ying, C., Feng, X., He, X. "[Optimal Calibration and Power Limits for Large Language Model Watermark Detection](https://arxiv.org/pdf/2612.46062v1)". Under review.
 
 - <strong>Wang, C.</strong>, Zhou, F., Ying, C. "[Optimal Transfer Learning for Human Preference Scores from Heterogeneous Machine Judges with Application to LLM Rankings](http://arxiv.org/abs/2612.10590)". Under review.
 
