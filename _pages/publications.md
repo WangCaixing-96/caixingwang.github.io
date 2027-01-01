@@ -12,6 +12,8 @@ permalink: /publications/
 
 - Shen, Z.<sup>$^\dagger$</sup>, <strong>Wang, C.</strong> <sup>$^\dagger$</sup>, Wang, S.<sup>$^\dagger$</sup>, Yan, Y. <sup>$^\dagger$</sup> "[High-Dimensional Differentially Private Quantile Regression: Distributed Estimation and Statistical Inference](https://arxiv.org/abs/2508.05212)". Minor Revision Resubmitted to IEEE Transactions on Information Theory.
 
+- <strong>Wang, C.</strong>, Wang, Y. "[Random Projections for Spectral Algorithms: Optimal Rates in Sobolev Norms](https://arxiv.org/pdf/2610.30948)". Artificial Intelligence Journal, accepted. 
+
 - Wang, C.<sup>$^\dagger$</sup>,  <strong>Wang, C.</strong> <sup>$^\dagger$</sup>, He, X.,  Feng, X (2026+). "[Transfer Learning for Kernel-based Regression](https://arxiv.org/pdf/2310.13966)". Journal of American Statistical Association, accepted.
 
 - <strong>Wang, C.</strong> (2026). "[Generalization Properties of Robust Learning with Random Features](https://www.computer.org/csdl/journal/tp/2026/07/11419881/2eyKAkdsOw8)". IEEE Transactions on Pattern Analysis and Machine Intelligence, 48 (7), 8199-8215.
@@ -42,8 +44,6 @@ permalink: /publications/
 # Preprints
 
 - Heng, Q., <strong>Wang, C</strong> <sup>$^\star$</sup>. "[Inertial Quadratic Majorization Minimization with Application to Kernel Regularized Learning](https://arxiv.org/pdf/2507.04247)". Reject with encouragement to resubmit in Journal of Machine Learning Research.
-
-- <strong>Wang, C.</strong>, Wang, Y. "[Random Projections for Spectral Algorithms: Optimal Rates in Sobolev Norms](https://arxiv.org/pdf/2610.30948)". Major revision Resubmitted to Artificial Intelligence Journal.
 
 - <strong>Wang, C.</strong>, Ying, C., Feng, X., He, X. "[Optimal Calibration and Power Limits for Large Language Model Watermark Detection](https://arxiv.org/pdf/2612.46062v1)". Under review.
 
